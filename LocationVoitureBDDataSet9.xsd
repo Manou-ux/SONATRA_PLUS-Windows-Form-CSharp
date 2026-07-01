@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="LocationVoitureBDDataSet" targetNamespace="http://tempuri.org/LocationVoitureBDDataSet9.xsd" xmlns:mstns="http://tempuri.org/LocationVoitureBDDataSet9.xsd" xmlns="http://tempuri.org/LocationVoitureBDDataSet9.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="LocationVoitureBDConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="LocationVoitureBDConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.LocationVoiture.Properties.Settings.GlobalReference.Default.LocationVoitureBDConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="VoitureTblTableAdapter" GeneratorDataComponentClassName="VoitureTblTableAdapter" Name="VoitureTbl" UserDataComponentName="VoitureTblTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="LocationVoitureBDConnectionString (Settings)" DbObjectName="LocationVoitureBD.dbo.VoitureTbl" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT Modele FROM dbo.VoitureTbl</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Modele" DataSetColumn="Modele" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="LocationVoitureBDDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="LocationVoitureBDDataSet" msprop:Generator_UserDSName="LocationVoitureBDDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="VoitureTbl" msprop:Generator_TableClassName="VoitureTblDataTable" msprop:Generator_TableVarName="tableVoitureTbl" msprop:Generator_TablePropName="VoitureTbl" msprop:Generator_RowDeletingName="VoitureTblRowDeleting" msprop:Generator_RowChangingName="VoitureTblRowChanging" msprop:Generator_RowEvHandlerName="VoitureTblRowChangeEventHandler" msprop:Generator_RowDeletedName="VoitureTblRowDeleted" msprop:Generator_UserTableName="VoitureTbl" msprop:Generator_RowChangedName="VoitureTblRowChanged" msprop:Generator_RowEvArgName="VoitureTblRowChangeEvent" msprop:Generator_RowClassName="VoitureTblRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Modele" msprop:Generator_ColumnVarNameInTable="columnModele" msprop:Generator_ColumnPropNameInRow="Modele" msprop:Generator_ColumnPropNameInTable="ModeleColumn" msprop:Generator_UserColumnName="Modele">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
